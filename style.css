@@ -1,0 +1,56 @@
+body{
+    font-family:arial;
+    background-color:#e6e3d3;
+}
+h1{
+    font-size:2em;
+    text-align:center;
+    color:rgb(62, 59, 59)
+}
+form{
+    background-color:white;
+    max-width:300px;
+    margin:auto;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:5px 5px 10px black;
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+}
+label{
+    font-size:1.5em;
+    font-weight:bold;
+   
+
+}
+input{
+   
+    text-align:center;
+    font-size:2em;
+     border-radius:5px;
+     margin-top:10px;
+     margin-bottom:15px;
+     border:2px solid;    
+}
+button{
+    font-size:2em;
+    border:none;
+    background-color:rgb(16, 136, 84);
+   margin-right:80px;
+   margin-left:50px;
+    cursor:pointer;
+    border-radius:5px;
+    text-align:center;
+
+}
+button:hover{
+    background-color:rgb(11, 62, 48);
+}
+#total{
+    font-size:2em;
+    font-weight:bold;
+}
+#total-amount{
+    color:green;
+}
